@@ -1,0 +1,102 @@
+
+body{
+    background-color:#eaeae5;
+    color: #231a06;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0%;
+    padding: 0%;
+    line-height: 1.6;
+}
+
+
+
+
+header{
+    background-color: #eaeae5;
+    color: #091e0c;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 3px solid #091e0c;
+}
+
+header .logo{
+    max-width: 1000px;
+    margin-bottom: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header h1{
+    margin: 0;
+    font-size: 2.8rem;
+    text-transform: uppercase;
+    letter-spacing: 5px ;
+}
+
+
+header p{
+    color: #091e0c;
+    font-style: italic;
+    font-size: 1.1rem;
+    margin-top: 5px;
+}
+
+
+
+
+
+
+
+
+main section{
+    background-color: #eaeae5;
+    padding: 2px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border-left: 5px solid #ab9871;
+    box-shadow: 0 4px 10px rgba(64, 83, 67, 0.7);
+    overflow: hidden;
+}
+
+main section h2{
+    color: #082811 ;
+    margin-top: 0;
+    border-bottom: 1px solid #332312;
+    padding-bottom: 10px;
+}
+
+main section img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #463d2a;
+    border-radius: 4px;
+}
+
+footer ul{
+    list-style-type: none;
+    color: #cccccc;
+    padding-left: 20px;
+}
+
+footer ul li{
+    margin-bottom: 10px;
+}
+
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #60744e;
+    color: #091e0c;
+    font-size: 0.9rem;
+    border-top: 1px solid #463d2a;
+    margin-top: 50px;
+}
+
+#carouselExample{
+    max-width: 60%;
+    margin: 0 auto;
+}
